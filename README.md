@@ -118,13 +118,13 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/mentor">Mentor</a></h3>
-      <p>An Agent Skill that turns a coding agent into a personal trainer: one task at a time, hints before answers, and progress that survives between sessions.</p>
+      <h3><a href="https://github.com/nightrunner91/nightskills">NightSkills</a></h3>
+      <p>A personal library of agent skills: portable instructions, reusable role personas and project conventions in one place. One clone and one config line put the same skill set on every machine. Home of the Mentor skill.</p>
       <p>
         <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
       </p>
-      <p><a href="https://github.com/nightrunner91/mentor">Source</a></p>
+      <p><a href="https://github.com/nightrunner91/nightskills">Source</a></p>
       <br />&nbsp;
     </td>
     <td width="50%" valign="top">
