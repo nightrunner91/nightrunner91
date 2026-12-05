@@ -59,7 +59,7 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
       </p>
-      <p><a href="https://nightcss.vercel.app/"><b>Docs</b></a> · <a href="https://github.com/nightrunner91/nightcss">Source</a></p>
+      <p><a href="https://nightcss.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/nightrunner91/nightcss">Source</a></p>
       <br />&nbsp;
     </td>
   </tr>
@@ -92,11 +92,13 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 
 ## More tools & experiments
 
-- [**Riff**](https://github.com/nightrunner91/riff) — Pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account. `JavaScript` · [Live demo](https://nightrunner91.github.io/riff/)
-- [**Huge Clock**](https://github.com/nightrunner91/huge-clock) — GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. `GNOME Shell` · `GJS`
-- [**Fetcho**](https://github.com/nightrunner91/fetcho) — Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. `TypeScript` · `Vite` · `Manifest V3`
-- [**Telepost**](https://github.com/nightrunner91/telepost) — Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. `Python` · `Docker` · `pytest`
-- [**Jan**](https://github.com/nightrunner91/jan) — A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model. `OpenWebUI` · `Prompt Engineering`
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[Riff](https://github.com/nightrunner91/riff)** | Pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account. | JavaScript |
+| **[Huge Clock](https://github.com/nightrunner91/huge-clock)** | GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. | GNOME Shell, GJS |
+| **[Fetcho](https://github.com/nightrunner91/fetcho)** | Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. | TypeScript, Vite, Manifest V3 |
+| **[Telepost](https://github.com/nightrunner91/telepost)** | Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. | Python, Docker, pytest |
+| **[Jan](https://github.com/nightrunner91/jan)** | A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model. | OpenWebUI, Prompt Engineering |
 
 ---
 
