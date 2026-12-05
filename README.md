@@ -39,6 +39,32 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
+      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
+      </p>
+      <p><a href="https://listify-me.up.railway.app/"><b>Live demo</b></a> · <a href="https://github.com/nightrunner91/listify">Source</a></p>
+      <br />&nbsp;
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nightrunner91/nightcss">NightCSS</a></h3>
+      <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
+      <p>
+        <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Lightning%20CSS-000000?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
+      </p>
+      <p><a href="https://nightcss.vercel.app/"><b>Docs</b></a> · <a href="https://github.com/nightrunner91/nightcss">Source</a></p>
+      <br />&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
       <p>Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.</p>
       <p>
@@ -51,25 +77,6 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
       <br />&nbsp;
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
-      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
-      </p>
-      <p><a href="https://listify-me.up.railway.app/"><b>Live demo</b></a> · <a href="https://github.com/nightrunner91/listify">Source</a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-</table>
-
-## More tools & experiments
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/nightrunner91/pipebot">Pipebot</a></h3>
       <p>Webhook relay that turns GitLab CI/CD events into readable Telegram notifications, with multi-repo routing and per-stage rules.</p>
       <p>
@@ -80,87 +87,16 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
       <p><a href="https://github.com/nightrunner91/pipebot">Source</a></p>
       <br />&nbsp;
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/telepost">Telepost</a></h3>
-      <p>Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-      </p>
-      <p><a href="https://github.com/nightrunner91/telepost">Source</a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/nightvue">Nightvue</a></h3>
-      <p>A Vue 2 starter with an SCSS toolkit for building custom interfaces from scratch: Sass mixins and functions, flexbox grid, router layouts and SVG sprites, with no prebuilt UI components. Archived in 2023, kept online as a live demo.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vue%20CLI-42B883?style=flat-square&logo=vue.js&logoColor=white"/>
-      </p>
-      <p><a href="https://nightrunner91.github.io/nightvue/"><b>Live demo</b></a> · <a href="https://github.com/nightrunner91/nightvue">Source</a></p>
-      <br />&nbsp;
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/fetcho">Fetcho</a></h3>
-      <p>Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Manifest%20V3-orange?style=flat-square&logo=googlechrome&logoColor=white"/>
-      </p>
-      <p><a href="https://github.com/nightrunner91/fetcho">Source</a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/nightskills">NightSkills</a></h3>
-      <p>A personal library of agent skills: portable instructions, reusable role personas and project conventions in one place. One clone and one config line put the same skill set on every machine. Home of the Mentor skill.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
-        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-      </p>
-      <p><a href="https://github.com/nightrunner91/nightskills">Source</a></p>
-      <br />&nbsp;
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/jan">Jan</a></h3>
-      <p>A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model.</p>
-      <p>
-        <img src="https://img.shields.io/badge/OpenWebUI-FF6B35?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Prompt%20Engineering-6E56CF?style=flat-square"/>
-      </p>
-      <p><a href="https://github.com/nightrunner91/jan">Source</a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/huge-clock">Huge Clock</a></h3>
-      <p>GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click.</p>
-      <p>
-        <img src="https://img.shields.io/badge/GNOME%20Shell-4A86CF?style=flat-square&logo=gnome&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GJS-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      </p>
-      <p><a href="https://github.com/nightrunner91/huge-clock">Source</a></p>
-      <br />&nbsp;
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/riff">Riff</a></h3>
-      <p>A pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/No%20dependencies-3C3C3C?style=flat-square"/>
-      </p>
-      <p><a href="https://nightrunner91.github.io/riff/"><b>Live demo</b></a> · <a href="https://github.com/nightrunner91/riff">Source</a></p>
-      <br />&nbsp;
-    </td>
   </tr>
 </table>
+
+## More tools & experiments
+
+- [**Riff**](https://github.com/nightrunner91/riff) — Pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account. `JavaScript` · [Live demo](https://nightrunner91.github.io/riff/)
+- [**Huge Clock**](https://github.com/nightrunner91/huge-clock) — GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. `GNOME Shell` · `GJS`
+- [**Fetcho**](https://github.com/nightrunner91/fetcho) — Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. `TypeScript` · `Vite` · `Manifest V3`
+- [**Telepost**](https://github.com/nightrunner91/telepost) — Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. `Python` · `Docker` · `pytest`
+- [**Jan**](https://github.com/nightrunner91/jan) — A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model. `OpenWebUI` · `Prompt Engineering`
 
 ---
 
