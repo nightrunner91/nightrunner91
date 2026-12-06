@@ -94,12 +94,12 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **[Fetcho](https://github.com/nightrunner91/fetcho)** | Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. | TypeScript, Vite, Manifest V3 |
-| **[Telepost](https://github.com/nightrunner91/telepost)** | Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. | Python, Docker, pytest |
-| **[Riff](https://github.com/nightrunner91/riff)** | Pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account. | JavaScript |
-| **[Huge Clock](https://github.com/nightrunner91/huge-clock)** | GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. | GNOME Shell, GJS |
-| **[Summa](https://github.com/nightrunner91/summa)** | Minimal GNOME balance tracker: manual account balances in MDL and USD, one total, a local JSON file, and no transactions, categories or bank sync. | Python, GTK 4, libadwaita |
-| **[Jan](https://github.com/nightrunner91/jan)** | A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model. | OpenWebUI, Prompt Engineering |
+| **[Fetcho](https://github.com/nightrunner91/fetcho)** | Chromium extension that recognizes the platform behind a video link, routes it to the right downloader and clicks through for you: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. | `TypeScript`, `Vite`, `Manifest V3` |
+| **[Telepost](https://github.com/nightrunner91/telepost)** | Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. | `Python`, `Docker`, `pytest` |
+| **[Riff](https://github.com/nightrunner91/riff)** | Pocket-sized JavaScript playground: editor on top, console below, a fresh sandbox on every run. One HTML file, no build step, no account. | `JavaScript` |
+| **[Huge Clock](https://github.com/nightrunner91/huge-clock)** | GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. | `GNOME Shell`, `GJS` |
+| **[Summa](https://github.com/nightrunner91/summa)** | Minimal GNOME balance tracker: manual account balances in MDL and USD, one total, a local JSON file, and no transactions, categories or bank sync. | `Python`, `GTK 4`, `libadwaita` |
+| **[Jan](https://github.com/nightrunner91/jan)** | A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. Add an alter by editing text, not by deploying a model. | `OpenWebUI`, `Prompt Engineering` |
 
 ---
 
