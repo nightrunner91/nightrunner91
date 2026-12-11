@@ -1,4 +1,6 @@
-# Semikin Nikita
+<img src="./github-header-banner.png" alt="Semikin Nikita — AI Product Engineer" width="100%" />
+
+# Hey there 👋
 
 **AI Product Engineer | Senior Frontend (React, Vue, TypeScript) | LLM integrations**
 
@@ -6,17 +8,14 @@
 
 ---
 
-AI Product Engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I come at frontend work from the product side, focus on getting new features shipped, and care about the codebase I leave behind.
+Eight years of frontend, mostly React and Vue. The part I like is where a rough idea turns into something people actually open. Most of what's on this page started as a tool I wanted to use.
 
-I use Claude Code, MCP servers and my own tooling to move faster inside a company's existing stack and codebase. My core principle: AI should augment engineers, not replace them.
-
-- **Tech stack:** React / Vue / TypeScript.
-- **Domains:** AI platforms, HR tech, fintech, healthtech, trading, blockchain, infrastructure.
-- **Experience:** complex UX workflows, dashboards, real-time websocket systems, admin panels, personal cabinets, commercial websites, landing pages.
+I use Claude Code, MCP servers and my own skills and plugins daily. Some of it is speed. Most of it is that the tooling is as much fun as the product.
 
 ## Skills
 
 ![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,docker,git&perline=8&theme=dark)
+
 - **Frontend:** React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS
 - **State & Data:** Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket
 - **AI Tooling:** Claude Code, OpenCode, MCP servers, OpenRouter, LM Studio, Ollama
@@ -25,17 +24,17 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 - **Testing & Debugging:** Vitest, Playwright, Sentry, Chrome DevTools
 - **Workflow:** Swagger, OpenAPI, Postman, YouTrack, Linear, Miro, Slack
 
-## Current focus
+## Right now
 
 - AI tooling: agents, skills, plugins, MCP servers
-- System design (main focus on Node.js & Postgres)
-- Product thinking & soft skills
+- Node.js and Postgres, mostly from the system design side
+- Product thinking: what to build, what to cut
 
-## Experience
+## Work
 
-8+ years at **Yucatech.Software**, from Junior Web Developer to Senior Frontend Engineer. I owned frontend architecture across client products in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates and prototypes, production releases, and long-term maintenance of the codebases behind them. Full history and project details live on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
+Day job: **Yucatech.Software**, junior web developer to senior frontend. Client projects in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates, prototypes, releases, then years of keeping the same codebases alive. The long version is on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
 
-## Featured pet-projects
+## Pet projects
 
 <table>
   <tr>
@@ -104,4 +103,4 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 
 ---
 
-*Open to collaboration on projects involving frontend architecture, complex interfaces, and AI integration.*
+*If something here was useful, or you want to argue about frontend, AI tooling or a weird side project: [email](mailto:semikin91@gmail.com) or [Telegram](https://t.me/nightrunner91).*
