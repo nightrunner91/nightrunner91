@@ -1,16 +1,14 @@
 <img src="./github-header-banner.png" alt="Semikin Nikita — AI Product Engineer" width="100%" />
 
-# Hey there 👋
-
 **AI Product Engineer | Senior Frontend (React, Vue, TypeScript) | LLM integrations**
 
 <a href="mailto:semikin91@gmail.com">semikin91@gmail.com</a> | [GitHub](https://github.com/nightrunner91/) | [LinkedIn](https://www.linkedin.com/in/semikin-nikita/) | [Telegram](https://t.me/nightrunner91)
 
 ---
 
-Eight years of frontend, mostly React and Vue. The part I like is where a rough idea turns into something people actually open. Most of what's on this page started as a tool I wanted to use.
+# Hey there 👋
 
-I use Claude Code, MCP servers and my own skills and plugins daily. Some of it is speed. Most of it is that the tooling is as much fun as the product.
+About me: 8+ years of frontend, mostly React and Vue. The part I like is where a rough idea turns into something people actually open. Most of what's on this page started as a tool I wanted to use. I use Claude Code, MCP servers and my own skills and plugins daily. Some of it is speed. Most of it is that the tooling is as much fun as the product.
 
 ## Skills
 
