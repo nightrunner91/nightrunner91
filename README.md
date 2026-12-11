@@ -8,7 +8,9 @@
 
 # Hey there 👋
 
-About me: 8+ years of frontend, mostly React and Vue. The part I like is where a rough idea turns into something people actually open. Most of what's on this page started as a tool I wanted to use. I use Claude Code, MCP servers and my own skills and plugins daily. Some of it is speed. Most of it is that the tooling is as much fun as the product.
+About me: 8+ years of frontend, mostly React and Vue. The part I like is where a rough idea turns into something people actually open. Most of what's on this page started as a tool I wanted to use.
+
+I use Claude Code, MCP servers and my own skills and plugins daily. Some of it is speed. Most of it is that the tooling is as much fun as the product. My core principle: AI should augment engineers, not replace them.
 
 ## Skills
 
@@ -22,13 +24,13 @@ About me: 8+ years of frontend, mostly React and Vue. The part I like is where a
 - **Testing & Debugging:** Vitest, Playwright, Sentry, Chrome DevTools
 - **Workflow:** Swagger, OpenAPI, Postman, YouTrack, Linear, Miro, Slack
 
-## Right now
+## Current focus
 
-- AI tooling: agents, skills, plugins, MCP servers
-- Node.js and Postgres, mostly from the system design side
-- Product thinking: what to build, what to cut
+- AI tooling
+- Node.js and Postgres
+- Product thinking
 
-## Work
+## Experience
 
 Day job: **Yucatech.Software**, junior web developer to senior frontend. Client projects in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates, prototypes, releases, then years of keeping the same codebases alive. The long version is on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
 
