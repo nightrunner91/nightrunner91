@@ -16,6 +16,7 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 
 ## Skills
 
+![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,docker,git&perline=8&theme=dark)
 - **Frontend:** React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS
 - **State & Data:** Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket
 - **AI Tooling:** Claude Code, OpenCode, MCP servers, OpenRouter, LM Studio, Ollama
