@@ -17,6 +17,7 @@ I use Claude Code, MCP servers and my own skills and plugins daily. Some of it i
 ![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,nodejs,postgres,docker,git&perline=10&theme=dark)
 
 - **Frontend:** React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS
+- **Backend**: Node.js, Express, Fastify, PostgreSQL, Drizzle ORM
 - **State & Data:** Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket
 - **AI Tooling:** Claude Code, OpenCode, MCP servers, OpenRouter, LM Studio, Ollama
 - **UI & Design:** Figma, Tailwind, shadcn/ui, Bootstrap 5
@@ -50,6 +51,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
       </p>
       <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+      <p>&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -65,6 +67,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
       </p>
       <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+      <p>&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -81,6 +84,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
       </p>
       <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+      <p>&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -94,6 +98,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
       </p>
       <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+      <p>&nbsp;</p>
     </td>
   </tr>
 </table>
