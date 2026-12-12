@@ -14,7 +14,7 @@ I use Claude Code, MCP servers and my own skills and plugins daily. Some of it i
 
 ## Skills
 
-![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,docker,git&perline=8&theme=dark)
+![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,nodejs,postgres,docker,git&perline=10&theme=dark)
 
 - **Frontend:** React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS
 - **State & Data:** Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket
@@ -42,8 +42,8 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
       <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
       <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
@@ -72,10 +72,13 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
       <p>Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.</p>
       <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
       </p>
       <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
     </td>
