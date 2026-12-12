@@ -48,7 +48,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
         <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
       </p>
-      <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-2EA44F?style=for-the-badge" alt="Live demo"/></a></p>
+      <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
       <br />&nbsp;
     </td>
     <td width="50%" valign="top">
@@ -60,7 +60,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-2EA44F?style=for-the-badge" alt="Live demo"/></a></p>
+      <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
       <br />&nbsp;
     </td>
   </tr>
@@ -74,7 +74,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
       </p>
-      <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-2EA44F?style=for-the-badge" alt="Live demo"/></a></p>
+      <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
       <br />&nbsp;
     </td>
     <td width="50%" valign="top">
@@ -86,7 +86,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
       </p>
-      <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2EA44F?style=for-the-badge" alt="Live demo"/></a></p>
+      <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
       <br />&nbsp;
     </td>
   </tr>
