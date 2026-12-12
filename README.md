@@ -38,7 +38,7 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
       <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
       <p>
@@ -50,9 +50,10 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       </p>
       <hr>
       <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="top">
       <h3><a href="https://github.com/nightrunner91/urme">Urme</a></h3>
       <p>Personal atlas of Chișinău: 27 curated places, visited and wanted marks with dates, notes and photos, a clustered map, and a public profile that stays closed until you open it.</p>
       <p>
@@ -63,11 +64,10 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       </p>
       <hr>
       <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
       <p>Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.</p>
       <p>
@@ -78,9 +78,10 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       </p>
       <hr>
       <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="top">
       <h3><a href="https://github.com/nightrunner91/nightcss">NightCSS</a></h3>
       <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
       <p>
@@ -91,7 +92,6 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
       </p>
       <hr>
       <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
     </td>
   </tr>
 </table>
