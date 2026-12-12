@@ -36,65 +36,64 @@ Day job: **Yucatech.Software**, junior web developer to senior frontend. Client 
 
 ## Favourite pet projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
-      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
-      </p>
-      <hr>
-      <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/urme">Urme</a></h3>
-      <p>Personal atlas of Chișinău: 27 curated places, visited and wanted marks with dates, notes and photos, a clustered map, and a public profile that stays closed until you open it.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      </p>
-      <hr>
-      <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
-      <p>Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-      </p>
-      <hr>
-      <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nightrunner91/nightcss">NightCSS</a></h3>
-      <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
-      <p>
-        <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Lightning%20CSS-000000?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
-      </p>
-      <hr>
-      <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <br />&nbsp;
-    </td>
-  </tr>
-</table>
+### [Listify](https://github.com/nightrunner91/listify)
+
+Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.
+
+<p>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
+</p>
+
+<p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+
+---
+
+### [Urme](https://github.com/nightrunner91/urme)
+
+Personal atlas of Chișinău: 27 curated places, visited and wanted marks with dates, notes and photos, a clustered map, and a public profile that stays closed until you open it.
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+<p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+
+---
+
+### [Prepra](https://github.com/nightrunner91/prepra)
+
+Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.
+
+<p>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</p>
+
+<p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
+
+---
+
+### [NightCSS](https://github.com/nightrunner91/nightcss)
+
+A design system in a single CSS file: modern reset, `--nc-*` design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.
+
+<p>
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Lightning%20CSS-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
+</p>
+
+<p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
 
 ## More tools & experiments
 
