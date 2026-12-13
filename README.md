@@ -83,12 +83,11 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
       <h3><a href="https://github.com/nightrunner91/nightcss">NightCSS</a></h3>
       <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
       <p>
-        <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white"/>
         <img src="https://img.shields.io/badge/SASS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
         <img src="https://img.shields.io/badge/Lightning%20CSS-000000?style=flat-square"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Agent%20Skills-8A2BE2?style=flat-square"/>
       </p>
       <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
       <p>&nbsp;</p>
