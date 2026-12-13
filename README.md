@@ -84,8 +84,7 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
       <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
       <p>
         <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SASS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Lightning%20CSS-000000?style=flat-square"/>
+        <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
       </p>
