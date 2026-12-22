@@ -66,11 +66,11 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
   <tr>
     <td valign="top">
       <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
-      <p>An open platform that prepares frontend developers for interviews and helps them grow into product engineers.</p>
+      <p>An open platform that prepares frontend developers for interviews and helps them grow into product engineers. The project is built around a large library of articles on frontend, backend development, architecture, and product engineering.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
