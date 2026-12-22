@@ -66,7 +66,7 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
   <tr>
     <td valign="top">
       <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
-      <p>Interview prep platform for frontend engineers: 208 articles in 16 sections, 160+ practice tasks with auto-checks, and an interview mode that maps your weak topics.</p>
+      <p>An open platform that prepares frontend developers for interviews and helps them grow into product engineers.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
