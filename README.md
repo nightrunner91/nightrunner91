@@ -23,7 +23,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
 ![MySkills](https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,nodejs,postgres,html,css,sass,docker,figma,git&perline=14&theme=dark)
 
 <p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/Claude_Code-1F2328?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/OpenCode-1F2328?style=flat-square&logo=opencode&logoColor=white" alt="OpenCode"/>
   <img src="https://img.shields.io/badge/MCP-1F2328?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
   <img src="https://img.shields.io/badge/OpenRouter-1F2328?style=flat-square&logo=openrouter&logoColor=white" alt="OpenRouter"/>
@@ -42,13 +42,14 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
 
 ## 🎯 Current Focus
 
-- AI tooling
+- AI tooling and workflows
 - Node.js and PostgreSQL
 - Product thinking
 
 ## 💼 Work Experience
 
 **Yucatech.Software**, junior web developer to senior frontend. Client projects in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates, prototypes, releases, then years of keeping the same codebases alive. The long version is on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
+Before working professionally, I built and ran fan sites on uCoz and did freelance work.
 
 ## ⭐ Favourite Projects
 
@@ -64,10 +65,11 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
       <p><a href="https://listify-me.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/listify">Source</a></p>
+      <p>&nbsp;&nbsp;</p>
     </td>
     <td valign="top" width="50%">
       <h3>Urme</h3>
-      <p>Personal atlas of Chișinău: 27 places to mark visited or wanted, with notes and photos.</p>
+      <p>Personal atlas of Chișinău: places to mark visited or wanted, with notes and photos.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
@@ -75,6 +77,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
       <p><a href="https://urme.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/urme">Source</a></p>
+      <p>&nbsp;&nbsp;</p>
     </td>
   </tr>
   <tr>
@@ -89,10 +92,11 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
       <p><a href="https://prepra.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/prepra">Source</a></p>
+      <p>&nbsp;&nbsp;</p>
     </td>
     <td valign="top" width="50%">
       <h3>NightCSS</h3>
-      <p>Design system in one CSS file: reset, <code>--nc-*</code> tokens, utilities, no build step.</p>
+      <p>Design system in one CSS file: reset, tokens, utilities, no build step.</p>
       <p>
         <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white"/>
         <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
@@ -100,6 +104,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
       </p>
       <p><a href="https://nightcss.vercel.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/nightcss">Source</a></p>
+      <p>&nbsp;&nbsp;</p>
     </td>
   </tr>
 </table>
