@@ -1,4 +1,8 @@
-# Semikin Nikita
+<p align="center">
+  <img src="github-header-banner.png" alt="Semikin Nikita banner">
+</p>
+
+# 👨‍💻 Semikin Nikita
 
 **AI Product Engineer | Senior Frontend (React, Vue, TypeScript) | LLM integrations**
 
@@ -6,11 +10,15 @@
 
 ---
 
-AI Product Engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I come at frontend work from the product side, focus on getting new features shipped, and care about the codebase I leave behind.
+## 👤 About me
 
-I use Claude Code, MCP servers and my own tooling to move faster inside a company's existing stack and codebase. My core principle: AI should augment engineers, not replace them.
+AI-first Product Engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I come at frontend work from the product side, focus on getting new features shipped, and care about the codebase I leave behind. I love building clean and tidy interfaces, creating products that feel pleasant and genuinely useful.
 
-## Skills
+## 💭 Philosophy
+
+AI should augment engineers, not replace them. I see it as a multiplier for people who understand the product and the codebase: it removes routine work, speeds up research and lets a small team ship what used to require a larger one.
+
+## 🛠️ Skills
 
 ![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,docker,git&perline=10&theme=dark)
 
@@ -22,36 +30,33 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 - **Testing & Debugging:** Vitest, Playwright, Sentry, Chrome DevTools
 - **Workflow:** Swagger, OpenAPI, Postman, YouTrack, Linear, Miro, Slack
 
-## Current focus
+## 🎯 Current Focus
 
 - AI tooling
-- Node.js and Postgres
+- Node.js and PostgreSQL
 - Product thinking
 
-## Experience
+## 💼 Work Experience
 
 **Yucatech.Software**, junior web developer to senior frontend. Client projects in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates, prototypes, releases, then years of keeping the same codebases alive. The long version is on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
 
-## Favourite pet projects
+## ⭐ Favourite Projects
 
 <table>
   <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nightrunner91/listify">Listify</a></h3>
-      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and Postgres database.</p>
+    <td valign="top" width="50%">
+      <h3>Listify</h3>
+      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and PostgreSQL database.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <p><a href="https://listify-me.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <p>&nbsp;</p>
+      <p><a href="https://listify-me.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/listify">Source</a></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nightrunner91/urme">Urme</a></h3>
+    <td valign="top" width="50%">
+      <h3>Urme</h3>
       <p>Personal atlas of Chișinău: 27 curated places, visited and wanted marks with dates, notes and photos, a clustered map, and a public profile that stays closed until you open it.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -59,13 +64,12 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <p><a href="https://urme.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <p>&nbsp;</p>
+      <p><a href="https://urme.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/urme">Source</a></p>
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nightrunner91/prepra">Prepra</a></h3>
+    <td valign="top" width="50%">
+      <h3>Prepra</h3>
       <p>An open platform that prepares frontend developers for interviews and helps them grow into product engineers. The project is built around a large library of articles on frontend, backend development, architecture, and product engineering.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -74,13 +78,10 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <p><a href="https://prepra.up.railway.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <p>&nbsp;</p>
+      <p><a href="https://prepra.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/prepra">Source</a></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nightrunner91/nightcss">NightCSS</a></h3>
+    <td valign="top" width="50%">
+      <h3>NightCSS</h3>
       <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
       <p>
         <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white"/>
@@ -88,13 +89,12 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
       </p>
-      <p><a href="https://nightcss.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-1F2328?style=for-the-badge&labelColor=1F2328" alt="Live demo"/></a></p>
-      <p>&nbsp;</p>
+      <p><a href="https://nightcss.vercel.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/nightcss">Source</a></p>
     </td>
   </tr>
 </table>
 
-## More tools & experiments
+## 🧪 More Experiments
 
 | Project | Description | Stack |
 | --- | --- | --- |
@@ -105,6 +105,13 @@ I use Claude Code, MCP servers and my own tooling to move faster inside a compan
 | **[Jan](https://github.com/nightrunner91/jan)** | A collection of AI personalities for OpenWebUI and local LLMs: one model, different system prompts, skills and knowledge. | `OpenWebUI`, `Prompt Engineering` |
 | **[Sundial](https://github.com/nightrunner91/sundial)** | GNOME Shell extension that paints a huge thin clock on the wallpaper: one per monitor, never in Alt+Tab, never steals a click. | `GNOME Shell`, `GJS` |
 | **[Summa](https://github.com/nightrunner91/summa)** | Minimal GNOME balance tracker: manual account balances in MDL and USD, one total, a local JSON file, and no transactions, categories or bank sync. | `Python`, `GTK 4`, `libadwaita` |
+
+## 📦 Legacy Projects
+
+- [NightList](https://github.com/nightrunner91/nightlist) — Vue.js client-side app for storing and sharing media collections: no database, no API, pure JS.
+- [NightPack](https://github.com/nightrunner91/nightpack) — Webpack-based front-end starter boilerplate.
+- [NightVue](https://github.com/nightrunner91/nightvue) — Vue-based front-end starter boilerplate for developers who prefer to start from scratch.
+- [MVGL Advanced](https://github.com/nightrunner91/mvgl-advanced) — tweaks that improve the default look and capabilities of myvideogamelist.com.
 
 ---
 
