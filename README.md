@@ -20,9 +20,19 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
 
 ## 🛠️ Skills
 
-![MySkills](https://skillicons.dev/icons?i=js,ts,react,vue,html,css,docker,git&perline=10&theme=dark)
+![MySkills](https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,nodejs,postgres,html,css,sass,docker,figma,git&perline=14&theme=dark)
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/OpenCode-1F2328?style=flat-square&logo=opencode&logoColor=white" alt="OpenCode"/>
+  <img src="https://img.shields.io/badge/MCP-1F2328?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
+  <img src="https://img.shields.io/badge/OpenRouter-1F2328?style=flat-square&logo=openrouter&logoColor=white" alt="OpenRouter"/>
+  <img src="https://img.shields.io/badge/LM_Studio-1F2328?style=flat-square&logo=lmstudio&logoColor=white" alt="LM Studio"/>
+  <img src="https://img.shields.io/badge/Ollama-1F2328?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+</p>
 
 - **Frontend:** React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS
+- **Backend:** Node.js, Fastify, Express, PostgreSQL, Drizzle, Python
 - **State & Data:** Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket
 - **AI Tooling:** Claude Code, OpenCode, MCP servers, OpenRouter, LM Studio, Ollama
 - **UI & Design:** Figma, Tailwind, shadcn/ui, Bootstrap 5
@@ -46,7 +56,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
   <tr>
     <td valign="top" width="50%">
       <h3>Listify</h3>
-      <p>Personal media tracker for games, films, books and music: no ads, no social feed, full export of your data. Runs as a real product with its own Fastify backend and PostgreSQL database.</p>
+      <p>Personal media tracker for games, films, books and music: no ads, full export.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
@@ -57,7 +67,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
     </td>
     <td valign="top" width="50%">
       <h3>Urme</h3>
-      <p>Personal atlas of Chișinău: 27 curated places, visited and wanted marks with dates, notes and photos, a clustered map, and a public profile that stays closed until you open it.</p>
+      <p>Personal atlas of Chișinău: 27 places to mark visited or wanted, with notes and photos.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
@@ -70,7 +80,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
   <tr>
     <td valign="top" width="50%">
       <h3>Prepra</h3>
-      <p>An open platform that prepares frontend developers for interviews and helps them grow into product engineers. The project is built around a large library of articles on frontend, backend development, architecture, and product engineering.</p>
+      <p>Open platform preparing frontend developers for interviews and growth into product engineers.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
@@ -82,7 +92,7 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
     </td>
     <td valign="top" width="50%">
       <h3>NightCSS</h3>
-      <p>A design system in a single CSS file: modern reset, <code>--nc-*</code> design tokens, layout primitives and utilities, plus a skill and checker for AI agents. One stylesheet, no build step, themeable with CSS variables.</p>
+      <p>Design system in one CSS file: reset, <code>--nc-*</code> tokens, utilities, no build step.</p>
       <p>
         <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white"/>
         <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
