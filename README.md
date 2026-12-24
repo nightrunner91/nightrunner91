@@ -4,23 +4,35 @@
 
 # 👨‍💻 Semikin Nikita
 
-**AI Product Engineer | Senior Frontend (React, Vue, TypeScript) | LLM integrations**
+**AI Product Engineer / Senior Frontend (React, Vue, TypeScript) | UX/UI Design | Agentic Workflows**
 
-<a href="mailto:semikin91@gmail.com">semikin91@gmail.com</a> | [GitHub](https://github.com/nightrunner91/) | [LinkedIn](https://www.linkedin.com/in/semikin-nikita/) | [Telegram](https://t.me/nightrunner91)
+<a href="mailto:semikin91@gmail.com">semikin91@gmail.com</a> ✦ [GitHub](https://github.com/nightrunner91/) ✦ [LinkedIn](https://www.linkedin.com/in/semikin-nikita/) ✦ [Telegram](https://t.me/nightrunner91)
 
 ---
 
 ## 👤 About me
 
-AI-first Product Engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I come at frontend work from the product side, focus on getting new features shipped, and care about the codebase I leave behind. I love building clean and tidy interfaces, creating products that feel pleasant and genuinely useful.
+AI-first product engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I work from the product side, ship new features, and try to leave the codebase better than I found it. I love building clean, tidy interfaces and products that feel pleasant and useful.
+
+🇷🇺 Russian (native) ✦ 🇬🇧 English (B2) ✦ 🇷🇴 Romanian (B1)
+
+📍 Chișinău, Moldova
+
+## 🔥 What I'm Doing
+
+- Building fast, easy-to-use interfaces and shipping them from idea to production.
+- Setting up and maintaining AI workflows for development.
+- Handling performance work and error monitoring, and looking for product improvements.
+- Making UX/UI design decisions on my own.
+- Comfortable enough with Backend and DevOps work to pick up tasks when needed.
 
 ## 💭 Philosophy
 
-AI should augment engineers, not replace them. I see it as a multiplier for people who understand the product and the codebase: it removes routine work, speeds up research and lets a small team ship what used to require a larger one.
+AI should augment engineers, not replace them. I see it as a multiplier for engineers who understand the product and the codebase. It takes over routine work, speeds up research, and lets a small team ship what used to require a larger team.
 
 ## 🛠️ Skills
 
-![MySkills](https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,nodejs,postgres,html,css,sass,docker,figma,git&perline=14&theme=dark)
+![MySkills](https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,nodejs,postgres,html,css,sass,figma,docker,git&perline=14&theme=dark)
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-1F2328?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
@@ -40,15 +52,10 @@ AI should augment engineers, not replace them. I see it as a multiplier for peop
 - **Testing & Debugging:** Vitest, Playwright, Sentry, Chrome DevTools
 - **Workflow:** Swagger, OpenAPI, Postman, YouTrack, Linear, Miro, Slack
 
-## 🎯 Current Focus
-
-- AI tooling and workflows
-- Node.js and PostgreSQL
-- Product thinking
-
 ## 💼 Work Experience
 
 **Yucatech.Software**, junior web developer to senior frontend. Client projects in AI platforms, HR tech, fintech, healthtech, trading, blockchain and infrastructure: estimates, prototypes, releases, then years of keeping the same codebases alive. The long version is on [LinkedIn](https://www.linkedin.com/in/semikin-nikita/).
+
 Before working professionally, I built and ran fan sites on uCoz and did freelance work.
 
 ## ⭐ Favourite Projects
@@ -68,15 +75,14 @@ Before working professionally, I built and ran fan sites on uCoz and did freelan
       <p>&nbsp;&nbsp;</p>
     </td>
     <td valign="top" width="50%">
-      <h3>Urme</h3>
-      <p>Personal atlas of Chișinău: places to mark visited or wanted, with notes and photos.</p>
+      <h3>Artifact</h3>
+      <p>Restored fan sites from web archive snapshots: original layouts, texts and images, browsable by year.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
       </p>
-      <p><a href="https://urme.up.railway.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/urme">Source</a></p>
+      <p><a href="https://artifact-theta-two.vercel.app/"><strong>Preview</strong></a>&nbsp;&nbsp;<a href="https://github.com/nightrunner91/artifact">Source</a></p>
       <p>&nbsp;&nbsp;</p>
     </td>
   </tr>
@@ -113,6 +119,7 @@ Before working professionally, I built and ran fan sites on uCoz and did freelan
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| **[Urme](https://github.com/nightrunner91/urme)** | Personal atlas of Chișinău: mark the places you have visited and the ones you still want to see, with notes and photos. | `TypeScript`, `Next.js`, `Node.js`, `PostgreSQL` |
 | **[Pipebot](https://github.com/nightrunner91/pipebot)** | Webhook relay that turns GitLab CI/CD events into readable Telegram notifications, with multi-repo routing and per-stage rules. | `Node.js`, `Express`, `Telegram` |
 | **[Telepost](https://github.com/nightrunner91/telepost)** | Telegram userbot that posts photos from a local folder on a schedule, randomizes delivery times and never sends the same file twice. | `Python`, `Docker` |
 | **[Fetcho](https://github.com/nightrunner91/fetcho)** | A Chromium browser extension that simplifies video downloads from social media: Instagram, X, YouTube Shorts, TikTok, Reddit, Facebook. | `TypeScript`, `Vite`, `Manifest V3` |
