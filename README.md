@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-header-banner.png" alt="Semikin Nikita banner">
+  <img src="media/github-header-banner.png" alt="Semikin Nikita banner">
 </p>
 
 # 👨‍💻 Semikin Nikita

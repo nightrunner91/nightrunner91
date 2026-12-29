@@ -1,0 +1,125 @@
+cv:
+  name: "Semikin Nikita"
+  headline: "AI Engineer / Senior Frontend (React, Vue, TypeScript) | UX/UI Design & Design Systems | Agentic Workflows"
+  location: "Chișinău, Moldova"
+  email: "semikin91@gmail.com"
+  phone: "+373 69980550"
+  social_networks:
+    - network: LinkedIn
+      username: semikin-nikita
+    - network: GitHub
+      username: nightrunner91
+    - network: Telegram
+      username: nightrunner91
+  sections:
+    Summary:
+      - "AI Engineer and Senior Frontend Engineer with 8+ years in frontend. I work at the intersection of design and engineering: I turn Figma into production React and Vue interfaces, and I make design decisions myself, from UX flows and information architecture to typography, spacing and interaction details. I build design systems and carry complex features from the first wireframe to a tested release. I care about the interface users see and the codebase I leave behind."
+      - "I build LLM integrations and agentic workflows with Claude Code, MCP servers and my own tooling to move faster inside a company's existing stack and codebase. My core principle: AI should augment engineers, not replace them."
+    Experience:
+      - company: "Yucatech.Software"
+        position: "Senior Frontend Engineer"
+        location: "Chișinău"
+        start_date: 2024-07
+        end_date: 2026-11
+        highlights:
+          - "Set up Claude Code agent orchestration across the company stack (YouTrack, GitLab, Sentry, Telegram, Figma), shortening ticket-to-release time."
+          - "Built an AI candidate screening system that reads resumes and answers, which cut first-round screening time and improved scoring accuracy."
+          - "Integrated an LLM-based AI assistant over WebSocket and MCP servers into the customer portal, letting HR managers get answers without switching between tools."
+          - "Designed in Figma and built a Vue 3 + WebSocket chat between HR and candidates, keeping all correspondence in one platform."
+          - "Designed and built asynchronous video interviews, giving candidates a time that suits them and HR a more consistent screening basis."
+          - "Built a facial skin health assessment system from AI analysis and questionnaires, automating the first diagnosis step."
+          - "Created a beauty profile dashboard with result charts and treatment package planning, putting care history and the plan on one screen."
+          - "Built an AI assistant chat for skin health consultations and raised user engagement."
+          - "Cut the SPA bundle by 38% and brought Lighthouse Performance and SEO scores above 90 with LCP under 2 seconds. Locked the thresholds into CI/CD to stop the numbers sliding back."
+          - "Raised unit test coverage to 80% and covered the critical funnels with E2E tests in CI/CD, which moves regression catching from production to before merge."
+          - "Rolled Sentry out to every project as the single monitoring system, with error capture, alerts and semantic versioning, so a production failure reaches the team faster."
+          - "Closed the security requirements on React and Vue projects: fixed the SecOps findings, enforced the rules in CI/CD, and passed the CASA and SOC 2 audits."
+          - "Migrated a legacy project from Vue 2/JS to Vue 3/TS without downtime, leaving the team a current codebase to maintain."
+          - "Mentored two junior developers: ran their onboarding, helped with markup, and walked them through team processes, so they took on independent tasks sooner."
+      - company: "Yucatech.Software"
+        position: "Middle Frontend Engineer"
+        location: "Chișinău, Moldova"
+        start_date: 2022-08
+        end_date: 2024-07
+        highlights:
+          - "Built and maintained the admin panel for VPN servers, bringing infrastructure control and pricing into one interface."
+          - "Moved the product from WordPress to Vue with a custom UI kit, then used the UX/UI audit results to make the visual style and the usability consistent."
+          - "Built a real-time dashboard for smart contracts and blockchain settlements with balances, transactions and reporting, so the portfolio is visible without manual exports."
+          - "Reworked the API contracts with a backend engineer: cleaned up the documentation and typing, moved off the legacy API, and got the system ready for a technical audit."
+          - "Built a trading operations screening and portfolio management platform that makes market analysis simpler from a single interface."
+          - "Connected the platform to a Telegram bot for market data and notifications inside the messenger."
+          - "Charted trading pair history with line and bar charts, so the dynamics fit on one screen."
+      - company: "Yucatech.Software"
+        position: "Junior Frontend Developer"
+        location: "Chișinău, Moldova"
+        start_date: 2020-08
+        end_date: 2022-08
+        highlights:
+          - "Built real-time data visualizations (tables, charts, diagrams) over WebSocket for an automated arbitrage platform, so the data updates without a page reload."
+          - "Ran a UX/UI audit of the whole product with a designer and shipped the fixes that came out of it."
+      - company: "Yucatech.Software"
+        position: "Web Developer"
+        location: "Chișinău, Moldova"
+        start_date: 2018-06
+        end_date: 2020-08
+        highlights:
+          - "Developed and maintained a large online services portal, keeping it stable and the content current."
+          - "Worked closely with the design team to keep the product's visuals and brand consistent."
+          - "Marked up, tested and maintained more than 20 landing pages for the company's internal products."
+    Skills:
+      - label: "Frontend"
+        details: "React, Next.js, Vue, Nuxt, TypeScript, JavaScript, HTML, SCSS"
+      - label: "Backend"
+        details: "Node.js, Fastify, Express, PostgreSQL, Drizzle, Python"
+      - label: "State & Data"
+        details: "Pinia, Zustand, TanStack Query, React/Vue Router, REST API, WebSocket"
+      - label: "AI Tooling"
+        details: "Claude Code, OpenCode, MCP servers, OpenRouter, LM Studio, Ollama"
+      - label: "UI & Design"
+        details: "Figma, Design Systems, UX/UI Audit, Tailwind, shadcn/ui, Bootstrap 5"
+      - label: "Build & Infra"
+        details: "Vite, Webpack, CI/CD, Docker, npm, Git"
+      - label: "Testing & Debugging"
+        details: "Vitest, Playwright, Sentry, Chrome DevTools"
+      - label: "Workflow"
+        details: "Swagger, OpenAPI, Postman, YouTrack, Linear, Miro, Slack"
+    Education:
+      - institution: "Universitatea Tehnică a Moldovei"
+        area: "Heating, Ventilation, Engineering Technology/Technician"
+        degree: "Bachelor's degree"
+        start_date: 2011-09
+        end_date: 2015-07
+    Languages:
+      - label: "Russian"
+        details: "Native / C2"
+      - label: "English"
+        details: "Professional Working / B2"
+      - label: "Romanian"
+        details: "Limited Working / B1"
+design:
+  theme: sb2nov
+  page:
+    show_footer: false
+    show_top_note: false
+  typography:
+    font_family: "Roboto"
+    alignment: "left"
+  entries:
+    highlights:
+      bullet: "•"
+      nested_bullet: "•"
+  templates:
+    experience_entry:
+      main_column: "**POSITION** | *COMPANY* | *LOCATION*\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: "*DATE*"
+  header:
+    connections:
+      phone_number_format: international
+locale:
+  language: english
+settings:
+  render_command:
+    output_folder: .
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true
