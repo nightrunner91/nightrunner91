@@ -4,7 +4,7 @@
 
 # 👨‍💻 Semikin Nikita
 
-**AI Product Engineer / Senior Frontend (React, Vue, TypeScript) | UX/UI Design | Agentic Workflows**
+**AI Engineer / Senior Frontend (React, Vue, TypeScript) | UX/UI Design & Design Systems | Agentic Workflows**
 
 <a href="mailto:semikin91@gmail.com">semikin91@gmail.com</a> ✦ [GitHub](https://github.com/nightrunner91/) ✦ [LinkedIn](https://www.linkedin.com/in/semikin-nikita/) ✦ [Telegram](https://t.me/nightrunner91)
 
