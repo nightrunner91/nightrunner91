@@ -12,11 +12,11 @@
 
 ## 👤 About me
 
-AI-first product engineer with 8+ years in frontend. I take products from prototype to production in React and Vue. I work from the product side, ship new features, and try to leave the codebase better than I found it. I love building clean, tidy interfaces and products that feel pleasant and useful.
+I'm an AI Engineer and Senior Frontend Engineer with 8+ years in frontend. I work at the intersection of design and engineering: I turn Figma into production React and Vue interfaces, and I make design decisions myself, from UX flows and information architecture to typography, spacing and interaction details. I care about the interface users see and the codebase I leave behind.
+
+I build design systems and carry complex features from the first wireframe to a tested release. I also build LLM integrations and agentic workflows with Claude Code, MCP servers and my own tooling, so I can move faster inside a company's existing stack and codebase. AI should augment engineers, not replace them.
 
 🇷🇺 Russian (native) ✦ 🇬🇧 English (B2) ✦ 🇷🇴 Romanian (B1)
-
-📍 Chișinău, Moldova
 
 ## 🔥 What I'm Doing
 
